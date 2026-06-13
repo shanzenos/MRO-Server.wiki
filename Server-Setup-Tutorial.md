@@ -49,9 +49,10 @@ Once you connect to your database instance,
 
 ### 1. Port Forwarding
 You must forward the following ports on whatever IP you will be hosting the server from.
+
 (TCP & UDP for both)
-Server Port: 9211
-Game Port: 30907
+* Server Port: 9211
+* Game Port: 30907
 
 These ports are set in "server.js".
 
