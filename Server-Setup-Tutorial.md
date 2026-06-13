@@ -3,11 +3,12 @@ Here is a basic tutorial on Server Setup:
 
 ### 1. Pre-Req files
 Make sure to setup the pre-requisites:
-[MySQL](https://www.mysql.com/)
-[NodeJS](https://nodejs.org/en)
+* [MySQL](https://www.mysql.com/)
+* [NodeJS](https://nodejs.org/en)
+
 
 -Optional-
-[Windows 11+ Game Client Fix](https://github.com/shanzenos/Metal-Rage-Online-Win11-Fix/releases/tag/Release)
+* [Windows 11+ Game Client Fix](https://github.com/shanzenos/Metal-Rage-Online-Win11-Fix/releases/tag/Release)
 
 ### 2. Configuring your MySQL database
 Now you'll begin configuring an instance of MySQL, your database's engine which powers it. If you know what you are doing, feel free to skip this section, if not follow the steps below:
