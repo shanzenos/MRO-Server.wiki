@@ -10,27 +10,27 @@ Make sure to setup the pre-requisites:
 [Windows 11+ Game Client Fix](https://github.com/shanzenos/Metal-Rage-Online-Win11-Fix/releases/tag/Release)
 
 ### 2. Configuring your MySQL database
-Now you'll begin configuring an instance of MySQL, your database's engine which powers it. If you know what you are doing, you're fine, if not follow the steps below:
+Now you'll begin configuring an instance of MySQL, your database's engine which powers it. If you know what you are doing, feel free to skip this section, if not follow the steps below:
 
--1. Choose detailed configuration.
+1. Choose detailed configuration.
 
--2. If you are running the server off a computer, choose developer machine. If you are running the server on a real server, choose server machine.
+2. If you are running the server off a computer, choose developer machine. If you are running the server on a real server, choose server machine.
 
--3. Choose multifunctional database.
+3. Choose multifunctional database.
 
--4. Leave the INNODB settings default.
+4. Leave the INNODB settings default.
 
--5. Choose manual setting, whatever that's above 2 for concurrent connections (really doesn't matter this is for remote DB access).
+5. Choose manual setting, whatever that's above 2 for concurrent connections (really doesn't matter this is for remote DB access).
 
--6. Enable TCP/IP networking must be ticked, port number should be 3306 default, tick add firewall exception for this port IF you want to remotely connect to your database. Enable strict mode.
+6. Enable TCP/IP networking must be ticked, port number should be 3306 default, tick add firewall exception for this port IF you want to remotely connect to your database. Enable strict mode.
 
--7. Standard character set.
+7. Standard character set.
 
--8. Install as windows service, service name should be MySQL, make sure launch automatically is still ticked.
+8.  Install as windows service, service name should be MySQL, make sure launch automatically is still ticked.
 
--9. Here you can set database password and enable remote access, only set it up if you know what you are doing. Any password you set here will need to be re-used in the later tutorials where indicated. If you do not wish to use a password, uncheck modify security settings and hit continue. 
+9.  Here you can set database password and enable remote access, only set it up if you know what you are doing. Any password you set here will need to be re-used in the later tutorials where indicated. If you do not wish to use a password, uncheck modify security settings and hit continue. 
 
--10. Hit execute and your MySQL service + config should be completed.
+10.  Hit execute and your MySQL service + config should be completed.
 
 ### 3. Accessing your MySQL instance and creating your database
 Use whichever database management tool you want, this guide however will assume you're using a GUI based database tool. 
@@ -38,11 +38,11 @@ Use whichever database management tool you want, this guide however will assume 
 
 Once you connect to your database instance, 
 
--Create a database named "mro"
+1. Create a database named "mro"
 
--Load the SQL database file from the project:[MRO Database](https://github.com/shanzenos/MRO-Server/blob/main/Metal%20Rage%20Online%20Server/metalrageserver.sql)
+2. Load the SQL database file from the project:[MRO Database](https://github.com/shanzenos/MRO-Server/blob/main/Metal%20Rage%20Online%20Server/metalrageserver.sql)
 
--Now the database will be fully populated with the table structures & data.
+3. Now the database will be fully populated with the table structures & data.
 
 ## Part 2: SERVER EMU SETUP
 
