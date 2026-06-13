@@ -5,7 +5,7 @@ This Wiki will compile documentation regarding the server, game client & basic s
 # Index
 
 ## Tutorials
-* [Server Setup](LINK)
+* [Server Setup](https://github.com/shanzenos/MRO-Server/wiki/Server-Setup-Tutorial)
 * [Game Client Setup & Info](https://github.com/shanzenos/MRO-Server/wiki/Game-Client-Setup-Tutorial)
 
 ## Misc Links
