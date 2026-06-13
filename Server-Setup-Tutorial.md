@@ -6,8 +6,6 @@ Make sure to setup the pre-requisites:
 * [MySQL](https://www.mysql.com/)
 * [NodeJS](https://nodejs.org/en)
 
-
-
 -Optional-
 * [Windows 11+ Game Client Fix](https://github.com/shanzenos/Metal-Rage-Online-Win11-Fix/releases/tag/Release)
 
