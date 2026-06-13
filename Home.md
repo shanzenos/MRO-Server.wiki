@@ -6,7 +6,7 @@ This Wiki will compile documentation regarding the server, game client & basic s
 
 ## Tutorials
 * [Server Setup](LINK)
-* [Game Client Setup](LINK)
+* [Game Client Setup & Info](https://github.com/shanzenos/MRO-Server/wiki/Game-Client-Setup-Tutorial)
 
 ## Misc Links
-
+* [Client Archive](https://archive.org/details/metal-rage-online-client)
