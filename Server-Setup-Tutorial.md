@@ -59,7 +59,7 @@ These ports are set in "server.js".
 ### 2. Add the server data
 You will need to add the contents of the server data package [here](https://archive.org/download/metal-rage-online-client/MetalRage%20Online/MRO%20ServerData/Server%20Assets.7z).
 
-Copy the "decrypted" folder, keys.bin & cache.bin files inside the server's gamefiles folder: "Metal Rage Online Server\static\gamefiles\".
+Copy the "decrypted" folder, keys.bin & cache.bin files inside the server's gamefiles folder: `"Metal Rage Online Server\static\gamefiles\"`.
 
 ### 3. Running the server
 From here, simply run the "Start Server.bat" file. If any dependencies or packages are missing the server will request to automatically download them & restart.
