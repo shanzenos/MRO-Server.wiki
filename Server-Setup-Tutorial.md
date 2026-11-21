@@ -5,6 +5,7 @@ Here is a basic tutorial on Server Setup:
 Make sure to setup the pre-requisites:
 * [MySQL](https://www.mysql.com/)
 * [NodeJS](https://nodejs.org/en)
+* [Server Data](https://archive.org/download/metal-rage-online-client/MetalRage%20Online/MRO%20ServerData/Server%20Assets.7z)
 
 -Optional-
 * [Windows 11+ Game Client Fix](https://github.com/shanzenos/Metal-Rage-Online-Win11-Fix/releases/tag/Release)
@@ -55,7 +56,12 @@ You must forward the following ports on whatever IP you will be hosting the serv
 
 These ports are set in "server.js".
 
-### 2. Running the server
+### 2. Add the server data
+You will need to add the contents of the server data package [here](https://archive.org/download/metal-rage-online-client/MetalRage%20Online/MRO%20ServerData/Server%20Assets.7z).
+
+Copy the "decrypted" folder, keys.bin & cache.bin files inside the server's gamefiles folder: "Metal Rage Online Server\static\gamefiles\".
+
+### 3. Running the server
 From here, simply run the "Start Server.bat" file. If any dependencies or packages are missing the server will request to automatically download them & restart.
 
 After that you should be able to connect to the server in-game. Add new accounts as needed to the database (registration implementation will come soon).
