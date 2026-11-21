@@ -10,3 +10,4 @@ This Wiki will compile documentation regarding the server, game client & basic s
 
 ## Misc Links
 * [Client Archive](https://archive.org/details/metal-rage-online-client)
+* [Server Data](https://archive.org/download/metal-rage-online-client/MetalRage%20Online/MRO%20ServerData/Server%20Assets.7z)
